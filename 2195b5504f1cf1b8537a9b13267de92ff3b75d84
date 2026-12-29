@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7abe5ebd_c5226a3d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-29T11:57:49Z",
+      "side": 1,
+      "message": "fixes wrong colours after upgrade from 23 to 24 when user had a non-default font selected in theme picker. \"OverlayManager: commit failed: cannot enable immutable overlay packages in runtime\"",
+      "revId": "2195b5504f1cf1b8537a9b13267de92ff3b75d84",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
